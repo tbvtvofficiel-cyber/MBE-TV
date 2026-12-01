@@ -649,7 +649,8 @@ async function mtOpen(i){
 function mtClose(){$('vm').style.display='none';$('vm-b').innerHTML=''}
 
 /* Partage officiel de la plateforme */
-const SITE='https://tbvtvofficiel-cyber.github.io/mathy-tv/';
+const 
+SITE='https://tbvtvofficiel-cyber.github.io/MBE-TV/';.
 function shareApp(){const d={title:'MATONDO BAMBA ESPÉRANCE TV NET',text:'Regardez les chaînes TV et radios gratuites sur MATONDO BAMBA ESPÉRANCE TV NET',url:SITE};if(navigator.share){navigator.share(d).catch(()=>{})}else copyApp()}
 function copyApp(){const ok=()=>alert('Lien copié avec succès !'),no=()=>prompt('Copiez ce lien :',SITE);if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(SITE).then(ok,no);else no()}
 
